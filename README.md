@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Multi-Object Detection and Movement Tracking System
 
 Modular Computer Vision + Full-Stack Python system built with **YOLOv8n**, **BoT-SORT**, **OpenCV**, **NumPy**, **Matplotlib**, **FastAPI**, **PostgreSQL**, **ReportLab**, **imageio-ffmpeg**, **HTML/CSS/vanilla JS**, and **Chart.js**.
@@ -52,3 +53,6 @@ Open `http://127.0.0.1:8000` in your browser.
 - `POST /api/analysis/{job_id}/zones/import` — Import/replace zones from JSON
 - `POST /api/analysis/{job_id}/zones/compute` — Compute entry/exit, occupancy, and dwell time stats
 - `GET /api/analysis/{job_id}/zones/stats` — Retrieve computed zone statistics & timeline events
+=======
+# Project1
+>>>>>>> 611825f6ba4a6bbe19bcb10584168ea242aacfb5
